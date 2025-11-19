@@ -35,6 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['intento'])) {
     <meta charset="UTF-8">
     <title>Adivina el número</title>
 </head>
+<link rel="stylesheet" href="estilos.css">
 <body>
     <h1>Adivina el número (1 al 10)</h1>
 
